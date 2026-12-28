@@ -1,8 +1,8 @@
 {
   "name": "Nano",
-  "symbol": "NANO",
+  "symbol": "XNO",
   "web": "https://nano.org/en",
-  "explorer": "https://nanocrawler.cc",
+  "explorer": "https://nanexplorer.com",
   "links": {
     "github": "nanocurrency",
     "coingecko": "nano",
